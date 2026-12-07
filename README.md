@@ -49,7 +49,7 @@ whose result file exists, so they can be interrupted and started again. `--dry` 
 `scheduler.py`.
 
 | Script | Runs |
-|---|---|---|
+|---|---|
 | `run_figure1.py` | 1080 runs of Algorithm 1 (3 values of m × 3 of β × 6 of n × 20 runs), each for all sample sizes N; then 360 continuations of the runs with m = 200 to N = 204800 |
 | `run_figure2.py` | 225 runs of Algorithm 2 (3 values of N × 3 of β × 5 of n × 5 runs) |
 | `run_figure3.py` | 225 runs of Algorithm 2 (3 lattices × 3 values of β × 5 of n × 5 runs) |
