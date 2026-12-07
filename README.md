@@ -112,10 +112,6 @@ Three details of how the runs were made are kept in the code because exact repro
   up to 204800 for every m: the runs with m = 200 are continued to 204800 samples by `worker_onestep_ext.py`, which
   regenerates the run from its seed and checks that it reproduces the stored values, and the values of the runs
   with m = 50 at N = 409600 are not used.
-* **Figures 2 and 3, a diagnostic that the paper does not use.** The runs with n ≤ 1000 and N ≥ 2000 also estimated
-  the KL divergence between the RBM and the target by annealed importance sampling. The estimate draws from the
-  random stream of the run, so these runs are reproduced exactly only with it. The launch scripts switch it on and
-  off as it was for each run (`kl_diagnostic` in `config.py`).
 * **Figures 2 and 3, number of chains.** A run simulates max(N, 2000) Glauber chains and uses the first N of them as
   the N samples of the algorithm.
 
