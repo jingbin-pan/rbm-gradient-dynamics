@@ -33,9 +33,9 @@ Both scripts read the merged results in `results/`.
 ## Repeating the experiments
 
 ```
-python tests.py                       # optional: checks of the code, one to two minutes
-python targets.py                     # target data, once: about 2.5 hours on 8 threads, 640 MB in targets/
-python run_figure1.py --workers 40    # one process per run; see the table below for the cost
+python tests.py                       # optional: checks of the code
+python targets.py                     # target data
+python run_figure1.py --workers 40    # one process per run
 python run_figure2.py --workers 40
 python run_figure3.py --workers 40
 python merge.py                       # combines the files of the single runs into the two files in results/
